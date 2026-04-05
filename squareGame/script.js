@@ -7,6 +7,14 @@ s1.addEventListener("mouseleave", function(){
     s1.innerHTML = "<h1>1</h1>"
 })
 
+s1.addEventListener("dblclick",function(){
+    let a= Math.floor(Math.random()*256)
+    let b= Math.floor(Math.random()*256)
+    let c= Math.floor(Math.random()*256)
+    s1.style.backgroundColor = `rgb(${a}, ${b},${c})`
+})
+
+
 
 let s2=document.getElementById("box3") 
 let clr = "green";
